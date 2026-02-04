@@ -1,0 +1,141 @@
+/* === Page-Specific Content Styling === */
+
+/* Header Section */
+.main-header {
+  padding: 15px 25px;
+  width: 100%;
+  background-color: #ffffff !important;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  color: #000;
+  background-color: #ffffff !important;
+}
+
+/* === Main Content Area === */
+.main-content {
+  flex-grow: 0.1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #ffffff;
+}
+
+.content-body {
+  flex-grow: 1;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  background-color: #ffffff !important;
+}
+
+.content-box {
+  background-color: #ffffff !important;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  overflow-x: auto;
+  height: 120%;
+}
+
+/* === Section Titles === */
+.content-box h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #000;
+  background-color: #ffffff !important;
+}
+
+/* === Filter Input === */
+.filter-input {
+  width: 70%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #fff !important;
+  color: #000;
+  font-size: 1rem;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+  align-self: center;
+}
+
+.filter-input::placeholder {
+  color: #666;
+}
+
+.filter-input:focus {
+  outline: none;
+  border-color: #40e0d0;
+  box-shadow: 0 0 0 3px rgba(64,224,208,0.2);
+}
+
+/* === Student Table === */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  table-layout: auto;
+}
+
+.student-table th,
+.student-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  color: #000;
+  white-space: nowrap;
+}
+
+.student-table th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+}
+
+.student-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.student-table tr:hover {
+  background-color: #f1f1f1;
+}
+.export-btn {
+  padding: 8px 16px;
+  background-color: #40e0d0; /* Turquoise */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.export-btn:hover:not(:disabled) {
+  background-color: #2fb8a8;
+}
+
+.export-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

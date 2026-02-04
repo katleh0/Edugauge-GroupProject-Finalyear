@@ -1,0 +1,144 @@
+/* --- Overall Page --- */
+.home {
+  min-height: 100vh;
+  background-color: #f7f6fb;
+  font-family: Arial, sans-serif;
+  color: #4f0c61;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background: #f5e9ff;
+  border-radius: 20px;
+  padding: 50px 40px;
+  box-shadow: 0 6px 20px rgba(80, 0, 100, 0.15);
+  gap: 40px; /* more space between text and image */
+  max-width: 1200px;
+  width: 100%;
+}
+
+.hero-text {
+  flex: 1 1 500px;
+  padding-right: 20px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #4f0c61;
+}
+
+.hero-text h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #6c6a7d;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #6c6a7d;
+  line-height: 1.6;
+}
+
+.login-cta {
+  background-color: #40e0d0;
+  color: white;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.login-cta:hover {
+  background-color: #36c8ba;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(64, 224, 208, 0.4);
+}
+
+.hero-image {
+  flex: 1 1 300px;
+  text-align: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  border-radius: 15px;
+  object-fit: contain;
+}
+
+/* --- Info Section --- */
+.info-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 50px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.info-card {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(142, 68, 173, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(142, 68, 173, 0.25);
+}
+
+.info-card h2 {
+  color: #8e44ad;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.info-card p {
+  color: #6c6a7d;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-text {
+    padding-right: 0;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-text h2 {
+    font-size: 1.3rem;
+  }
+
+  .hero-image img {
+    max-width: 250px;
+    margin-top: 20px;
+  }
+
+  .info-section {
+    grid-template-columns: 1fr;
+  }
+}

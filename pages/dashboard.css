@@ -1,0 +1,139 @@
+/* === Dashboard Page Styling === */
+.dashboard-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px 20px 80px 20px; /* extra bottom padding to prevent cut-off */
+  background-color: #ffffff;
+  color: #000000;
+  box-sizing: border-box;
+
+  /* Fix cut-off issue */
+  height: 100vh; /* full viewport height */
+  overflow-y: auto; /* allow content to fully display */
+}
+
+/* === Header === */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+  flex: 1;
+  min-width: 200px;
+}
+
+/* === Profile Section (scoped to dashboard header) === */
+.dashboard-header .profile-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.dashboard-header .profile-icon {
+  font-size: 1.5rem;
+}
+
+/* === Dashboard Widgets Layout === */
+.dashboard-widgets {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-grow: 1;
+}
+
+/* === Dashboard Cards / Boxes === */
+.dashboard-box {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  font-size: 1rem;
+  color: #000000;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+  line-height: 1.6;
+
+  /* Adjusted sizing */
+  width: 100%;
+  max-width: 900px; /* slightly wider than before */
+  margin: 0 auto;   /* centers boxes */
+  overflow-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.dashboard-box:hover {
+  transform: translateY(-5px);
+  background-color: #f5f5f5;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+/* === Box Headings === */
+.box-heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-align: center;
+  word-break: break-word;
+}
+
+/* === Box Content === */
+.box-content {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  text-align: center;
+  word-break: break-word;
+}
+
+/* === Task List === */
+.task-list {
+  list-style-type: none;
+  padding-left: 0;
+  line-height: 1.6;
+  text-align: left;
+  margin: 0;
+}
+
+.task-list li {
+  margin-bottom: 10px;
+  word-break: break-word;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+/* === Responsive Fixes === */
+@media (max-width: 1024px) {
+  .dashboard-box {
+    max-width: 700px; /* slightly narrower for medium screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-page {
+    padding: 15px 15px 30px 15px; /* mobile padding */
+  }
+
+  .dashboard-box {
+    padding: 20px;
+    max-width: 100%; /* fill width on small screens */
+  }
+
+  .dashboard-title {
+    font-size: 1.5rem;
+  }
+}

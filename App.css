@@ -1,0 +1,69 @@
+/* Make the whole app fill the screen */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f7f7; /* default dark background */
+  color: white;
+}
+
+/* Remove default Vite centering */
+#root {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Layout wrapper (sidebar + main content) */
+.layout {
+  display: flex;
+  flex: 1;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #6a1b9a; /* purple */
+  color: white;
+  flex-shrink: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+}
+
+/* Sidebar links */
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 8px 0;
+  transition: color 0.2s;
+}
+.sidebar a:hover {
+  color: #12afe4; /* yellow hover */
+}
+
+/* Main content */
+.content {
+  flex: 1;
+  padding: 20px;
+  background: #ebe8e8; /* slightly lighter dark */
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+/* Cards / containers inside pages */
+.card {
+  background: #ece9e9;
+  padding: 1.5em;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(243, 241, 241, 0.904);
+  margin-bottom: 1.5em;
+}

@@ -1,0 +1,28 @@
+/* src/components/TestTimer.css */
+.test-timer {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  text-align: center;
+  min-width: 220px;
+}
+
+.timer-green {
+  background-color: #13e244; /* Green */
+}
+
+.timer-orange {
+  background-color: #db6b0f; /* Orange */
+}
+
+.timer-red {
+  background-color: #ca1123; /* Red */
+}

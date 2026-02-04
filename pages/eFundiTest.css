@@ -1,0 +1,239 @@
+/* Scope all styles to only apply within EFundiTest */
+.efundi-test-page {
+  width: 100%;
+  height: 100%;
+}
+
+/* ==============================
+   Layout and Main
+============================== */
+.efundi-test-page .layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  width: 100%;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.efundi-test-page .main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+}
+
+/* ==============================
+   Header
+============================== */
+.efundi-test-page .main-header {
+  padding: 1rem;
+  background-color: #ffffff;
+  color: white;
+  width: 92%;
+  margin: 0 auto;
+}
+
+.efundi-test-page .header-title {
+  margin: 1;
+  font-size: 1.5rem;
+}
+
+.efundi-test-page .profile-section {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+/*==============================
+   Content
+==============================*/
+.efundi-test-page .content {
+  background-color: #ffffff;
+  flex: 1;
+  padding: 0.3rem;
+  width: 95%;
+  overflow: auto;
+  margin: 0 auto;
+}
+
+.efundi-test-page .content-body {
+  background: #ffffff;
+  padding: 1rem;
+  width: 100%;
+  margin: 0 auto;
+  flex-grow: 1;
+  min-height: 10;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0.1px;
+  height: auto;
+}
+
+.efundi-test-page .content-box {
+  width: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.efundi-test-page .content-box h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  color: #0e0d0d;
+}
+
+.efundi-test-page .content-box p {
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  color: #0e0d0d; /*Ensures text is black and always visible */
+}
+
+/* ==============================
+   Options Styling
+============================== */
+.efundi-test-page .content-box div {
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.efundi-test-page .content-box input[type="radio"] {
+  margin: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.efundi-test-page .content-box label {
+  font-size: 1rem;
+  margin: 0;
+  color: #0e0d0d;
+}
+
+/* ==============================
+   Calendar Image
+============================== */
+.efundi-test-page .calendar-image {
+  width: 60%;
+  height: auto;
+  border-radius: 12px;
+  margin-top: -2rem;
+  display: block;
+  object-fit: cover;
+  background-color: #f0f0f0;
+}
+
+/* ==============================
+   Button Section
+============================== */
+.efundi-test-page .button-section {
+  display: flex;
+  justify-content: flex-start;
+  padding: 1rem;
+  background-color: #ffffff;
+  width: 100%;
+  gap: 1rem;
+  text-align: center;
+  margin-top: 0px;
+  margin-bottom: 1rem;
+  padding-bottom: 20px;
+  flex-shrink: 0;
+  bottom: 0;
+
+}
+
+.efundi-test-page .btn {
+  padding: 7px 10px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  transition: background-color 0.2s ease;
+
+}
+
+.efundi-test-page .save-btn {
+  background-color: #2bb9a8
+}
+.efundi-test-page .save-btn:hover {
+  background-color: #2bb9a8
+}
+
+.efundi-test-page .submit-btn {
+  background-color: #2bb9a8
+}
+.efundi-test-page .submit-btn:hover {
+  background-color: #2bb9a8
+}
+
+.efundi-test-page .next-btn {
+  background-color: #2bb9a8
+}
+.efundi-test-page .next-btn:hover {
+  background-color: #2bb9a8
+}
+
+.efundi-test-page .previous-btn {
+  background-color: #ccc;
+}
+.efundi-test-page .previous-btn:hover {
+  background-color: #2bb9a8
+}
+
+.efundi-test-page .center-buttons {
+  flex-grow: 1;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+/* Popup overlay */
+.efundi-test-page .popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Popup box */
+.efundi-test-page .popup-box {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+  max-width: 400px;
+  width: 80%;
+}
+
+.efundi-test-page .popup-box p {
+  color: #000;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.option-item label {
+  font-size: 16px;
+  cursor: pointer;
+}
